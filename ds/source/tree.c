@@ -120,3 +120,7 @@ x->right=NULL;
 x->p=NULL;
 return x;
 }
+
+btNode* btCreate(int* x, int n){
+return bstCreate(x, n);
+}
